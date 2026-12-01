@@ -192,17 +192,4 @@ python scripts/generate_pidcsp_g_classifier_pt.py \
 
 ## Acknowledgments
 
-PIDCSP is developed from the open-source [DiffCSP](https://github.com/jiaor17/DiffCSP) implementation and retains its joint periodic diffusion foundation. The original framework also builds on [CDVAE](https://github.com/txie-93/cdvae). Perov-5, Carbon-24, and MP-20 originate from CDVAE, while MPTS-52 follows the MP time-split dataset.
-
-Please cite the upstream DiffCSP work when this inherited foundation is used:
-
-```bibtex
-@article{jiao2023crystal,
-  title={Crystal structure prediction by joint equivariant diffusion},
-  author={Jiao, Rui and Huang, Wenbing and Lin, Peijia and Han, Jiaqi and Chen, Pin and Lu, Yutong and Liu, Yang},
-  journal={arXiv preprint arXiv:2309.04475},
-  year={2023}
-}
-```
-
 Add the PIDCSP paper citation here when its public bibliographic record is available.
